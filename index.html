@@ -99,6 +99,7 @@ dialog p,dialog li{color:var(--mut);line-height:1.55;font-size:15px;margin-botto
 dialog ul{padding-left:20px}
 .cerrar{margin-top:14px;background:var(--ac);color:var(--acink);border:none;border-radius:12px;padding:12px 26px;font:800 15px Manrope,sans-serif;cursor:pointer}
 @media(max-width:560px){.grid{grid-template-columns:1fr}.hero{padding-top:30px}}
+.ico-fino{width:1.1em;height:1.1em;vertical-align:-0.18em;flex:none}
 </style>
 </head>
 <body>
@@ -107,7 +108,7 @@ dialog ul{padding-left:20px}
 #appiaFestividad{position:relative;z-index:60;margin:calc(10px + env(safe-area-inset-top,0px)) auto 4px;width:min(680px,calc(100% - 24px));box-sizing:border-box;border-radius:22px;padding:18px 52px 18px 20px;color:#fffaf0;font-family:Georgia,'Times New Roman',serif;box-shadow:0 14px 34px rgba(43,7,20,.28);overflow:hidden;text-align:center}
 #appiaFestividad:before{content:"✦ ✧ ✦";position:absolute;inset:8px auto auto 14px;opacity:.75;font-size:13px;letter-spacing:6px}
 #appiaFestividad:after{content:"✦ ✧ ✦";position:absolute;inset:auto 14px 8px auto;opacity:.75;font-size:13px;letter-spacing:6px}
-#appiaFestividad .af-emoji{font-size:34px;line-height:1;display:block;margin-bottom:6px;filter:drop-shadow(0 3px 6px rgba(0,0,0,.25))}
+#appiaFestividad .af-icono{font-size:34px;line-height:1;display:block;margin-bottom:6px;filter:drop-shadow(0 3px 6px rgba(0,0,0,.25))}
 #appiaFestividad .af-titulo{font-size:clamp(24px,6vw,34px);font-weight:700;line-height:1.12;margin:0}
 #appiaFestividad .af-texto{font-family:system-ui,-apple-system,sans-serif;font-size:15px;line-height:1.45;margin:7px auto 0;max-width:520px}
 #appiaFestividad .af-cerrar{position:absolute;top:10px;right:10px;width:38px;height:38px;border:1px solid rgba(255,255,255,.65);border-radius:999px;background:rgba(255,255,255,.18);color:#fff;font-size:22px;line-height:1;cursor:pointer}
@@ -121,13 +122,13 @@ dialog ul{padding-left:20px}
   var hoy=new Date();
   var md=String(hoy.getMonth()+1).padStart(2,"0")+"-"+String(hoy.getDate()).padStart(2,"0");
   var fiestas={
-    "02-13":{id:"san-valentin",clase:"af-valentin",emoji:"💌",titulo:"Mañana es San Valentín",texto:"Que el amor —empezando por el tuyo— te encuentre en cada rincón. "+app+" te celebra hoy y mañana. 💖"},
-    "02-14":{id:"san-valentin",clase:"af-valentin",emoji:"💖",titulo:"¡Feliz San Valentín!",texto:"Hoy se celebra el amor en todas sus formas, y tú eres protagonista. Con cariño, "+app+"."},
-    "12-23":{id:"nochebuena",clase:"af-navidad",emoji:"🕯️",titulo:"Mañana es Nochebuena",texto:"Que tu casa se llene de luz, calma y las personas que amas. "+app+" te acompaña en la espera. ✨"},
-    "12-24":{id:"nochebuena",clase:"af-navidad",emoji:"🎄",titulo:"¡Feliz Nochebuena!",texto:"Que esta Navidad te abrace con paz, amor y momentos que se queden para siempre. Con cariño, "+app+"."},
-    "12-25":{id:"navidad",clase:"af-navidad",emoji:"🎄",titulo:"¡Feliz Navidad!",texto:"Que hoy sobren la calma, la risa y el amor en tu mesa. "+app+" te desea una Navidad hermosa. ✨"},
-    "12-31":{id:"ano-nuevo",clase:"af-ano",emoji:"🥂",titulo:"¡Feliz Año Nuevo!",texto:"Esta noche brindamos por todo lo que viene: salud, amor y sueños cumplidos. Gracias por estar en "+app+". ✨"},
-    "01-01":{id:"ano-nuevo",clase:"af-ano",emoji:"🎆",titulo:"¡Feliz Año Nuevo!",texto:"Un año nuevo para florecer a tu manera. "+app+" te acompaña desde el primer día. ✨"}
+    "02-13":{id:"san-valentin",clase:"af-valentin",icono:'<svg class="ico-fino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12.5" rx="2"/><path d="m3.5 7.5 8.5 6 8.5-6"/><path d="M12 16.6s-2-1.3-2-2.6c0-.8.6-1.3 1.2-1.3.3 0 .6.2.8.4.2-.2.5-.4.8-.4.6 0 1.2.5 1.2 1.3 0 1.3-2 2.6-2 2.6Z"/></svg>',titulo:"Mañana es San Valentín",texto:"Que el amor —empezando por el tuyo— te encuentre en cada rincón. "+app+" te celebra hoy y mañana."},
+    "02-14":{id:"san-valentin",clase:"af-valentin",icono:'<svg class="ico-fino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.2S4.7 15.6 2.9 11A5.1 5.1 0 0 1 12 6.6 5.1 5.1 0 0 1 21.1 11c-1.8 4.6-9.1 9.2-9.1 9.2Z"/><path d="M17.8 3.8l.4 1.2 1.2.4-1.2.4-.4 1.2-.4-1.2-1.2-.4 1.2-.4Z"/></svg>',titulo:"¡Feliz San Valentín!",texto:"Hoy se celebra el amor en todas sus formas, y tú eres protagonista. Con cariño, "+app+"."},
+    "12-23":{id:"nochebuena",clase:"af-navidad",icono:'<svg class="ico-fino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1.4 1.9 1.4 3.4 0 4.9C10.6 6.4 10.6 4.9 12 3Z"/><path d="M12 7.9v2.1"/><path d="M9.2 10h5.6v9.5H9.2Z"/><path d="M5.5 20.5h13M9.2 14.5c1 .8 1.8-.8 2.8 0s1.8-.8 2.8 0"/></svg>',titulo:"Mañana es Nochebuena",texto:"Que tu casa se llene de luz, calma y las personas que amas. "+app+" te acompaña en la espera."},
+    "12-24":{id:"nochebuena",clase:"af-navidad",icono:'<svg class="ico-fino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2 15.8 9h-2.4l3.4 5H7.2l3.4-5H8.2Z"/><path d="M12 14v6.5M9 20.5h6"/><path d="M12 14.8s-1.7-1.1-1.7-2.2c0-.6.5-1.1 1-1.1.3 0 .5.1.7.3.2-.2.4-.3.7-.3.5 0 1 .5 1 1.1 0 1.1-1.7 2.2-1.7 2.2Z"/></svg>',titulo:"¡Feliz Nochebuena!",texto:"Que esta Navidad te abrace con paz, amor y momentos que se queden para siempre. Con cariño, "+app+"."},
+    "12-25":{id:"navidad",clase:"af-navidad",icono:'<svg class="ico-fino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2 15.8 9h-2.4l3.4 5H7.2l3.4-5H8.2Z"/><path d="M12 14v6.5M9 20.5h6"/><path d="M12 14.8s-1.7-1.1-1.7-2.2c0-.6.5-1.1 1-1.1.3 0 .5.1.7.3.2-.2.4-.3.7-.3.5 0 1 .5 1 1.1 0 1.1-1.7 2.2-1.7 2.2Z"/></svg>',titulo:"¡Feliz Navidad!",texto:"Que hoy sobren la calma, la risa y el amor en tu mesa. "+app+" te desea una Navidad hermosa."},
+    "12-31":{id:"ano-nuevo",clase:"af-ano",icono:'<svg class="ico-fino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3.5h4.6c0 3.8-1 5.7-2.3 5.7S5.5 7.3 5.5 3.5Z"/><path d="M7.8 9.2v8M5.3 20.3h5M7.8 17.2v3.1"/><path d="M13.9 3.5h4.6c0 3.8-1 5.7-2.3 5.7s-2.3-1.9-2.3-5.7Z"/><path d="M16.2 9.2v8M13.7 20.3h5M16.2 17.2v3.1"/><path d="M12 3l.4 1.2L13.6 4.6l-1.2.4L12 6.2l-.4-1.2L10.4 4.6l1.2-.4Z"/></svg>',titulo:"¡Feliz Año Nuevo!",texto:"Esta noche brindamos por todo lo que viene: salud, amor y sueños cumplidos. Gracias por estar en "+app+"."},
+    "01-01":{id:"ano-nuevo",clase:"af-ano",icono:'<svg class="ico-fino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 11V4.5M12 11 6.8 6M12 11l5.2-5M12 11H5M12 11h7M12 11l-4.5 4.5M12 11l4.5 4.5"/><circle cx="12" cy="11" r="1.1"/><path d="M4.5 20.5c2.2-3.2 4.8-4.8 7.5-4.8s5.3 1.6 7.5 4.8"/><path d="M5 3.5h.01M19 3.5h.01M3.5 10h.01M20.5 10h.01"/></svg>',titulo:"¡Feliz Año Nuevo!",texto:"Un año nuevo para florecer a tu manera. "+app+" te acompaña desde el primer día."}
   };
   var f=fiestas[md]; if(!f) return;
   var clave="appia-festividad-cerrada-"+hoy.getFullYear()+"-"+md+"-"+f.id;
@@ -136,7 +137,7 @@ dialog ul{padding-left:20px}
     if(document.getElementById("appiaFestividad")) return;
     var caja=document.createElement("section");
     caja.id="appiaFestividad"; caja.className=f.clase; caja.setAttribute("role","status");
-    caja.innerHTML='<button type="button" class="af-cerrar" aria-label="Cerrar felicitación">×</button><span class="af-emoji" aria-hidden="true">'+f.emoji+'</span><p class="af-titulo"></p><p class="af-texto"></p>';
+    caja.innerHTML='<button type="button" class="af-cerrar" aria-label="Cerrar felicitación">×</button><span class="af-icono" aria-hidden="true">'+f.icono+'</span><p class="af-titulo"></p><p class="af-texto"></p>';
     caja.querySelector(".af-titulo").textContent=f.titulo;
     caja.querySelector(".af-texto").textContent=f.texto;
     caja.querySelector(".af-cerrar").addEventListener("click",function(){
@@ -205,7 +206,7 @@ dialog ul{padding-left:20px}
 <div class="bar"><i style="width:66%"></i></div>
 <div class="row"><span>Transporte · hoy</span><b>$166</b></div>
 <div class="bar rosa"><i style="width:34%"></i></div>
-<div class="row"><span>🔁 Recurrente: luz</span><b>Día 15</b></div>
+<div class="row"><span><svg class="ico-fino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20.2 3.2v4.2H16"/></svg> Recurrente: luz</span><b>Día 15</b></div>
 </div>
 <div class="precio"><div class="p">$49 al mes</div><div class="d">O $299 al año. Cuenta compartida con tu familia.</div></div>
 <a class="entrar" href="https://app-hogar.pages.dev/" target="_blank" rel="noopener">Entrar a GastIA</a>
