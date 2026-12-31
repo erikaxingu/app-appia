@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AppIA · Tu vida, tus reglas. Tus apps, tu comunidad</title>
+<meta name="description" content="AppIA es la casa de 9 apps hechas para mujeres: Mi Grimorio, AhorrIA, BrokIA, CumplIA, HuellIA, SegurIA, LiterIA, EquIA y PlayIA. Libre de publicidad, respaldo en la nube y precios en pesos.">
+<meta name="theme-color" content="#0A3323">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AppIA">
+<meta property="og:title" content="AppIA · Tu vida, tus reglas. Tus apps, tu comunidad">
+<meta property="og:description" content="9 apps hechas para mujeres. Libre de publicidad.">
+<meta property="og:image" content="og-appia.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="64x64" href="icono-64.png">
+<link rel="apple-touch-icon" href="icono-180.png">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem('appia_tema');if(['loto','bosque'].includes(t))document.documentElement.dataset.tema=t;if(localStorage.getItem('appia_modo')==='noche')document.documentElement.dataset.modo='noche'}catch(e){}</script>
+<style>
+:root{--bg1:#F7F4D5;--bg2:#F4FDCE;--card:#fffef6;--ink:#0A3323;--mut:#4d5f4a;--line:#d8e2b8;--soft:#eef5d8;--softline:#839958;--softink:#33511f;--ac:#F98093;--acink:#4a0f1c;--head1:#F4FDCE;--head2:#F7F4D5;--gold:#c9a227;--shadow:0 10px 30px rgba(10,51,35,.12)}
+:root[data-tema=loto]{--bg1:#ffe9ee;--bg2:#F7F4D5;--card:#fffafa;--ink:#40202a;--mut:#7a5560;--line:#f3cdd4;--soft:#fff0f3;--softline:#F98093;--softink:#7c2438;--ac:#F98093;--acink:#4a0f1c;--head1:#fff0f3;--head2:#F7F4D5;--shadow:0 10px 30px rgba(124,36,56,.14)}
+:root[data-tema=bosque]{--bg1:#e3efdd;--bg2:#f2f6e4;--card:#fcfff8;--ink:#123524;--mut:#47614e;--line:#bfd6b4;--soft:#e6f2dc;--softline:#5d8a4e;--softink:#24451f;--ac:#a9bf7a;--acink:#1d3312;--head1:#e6f2dc;--head2:#f2f6e4;--shadow:0 10px 30px rgba(18,53,36,.14)}
+:root[data-modo=noche]{--bg1:#0c1f16;--bg2:#12291c;--card:#173325;--ink:#F7F4D5;--mut:#b9c9a8;--line:#2c4a36;--soft:#1d3d2a;--softline:#839958;--softink:#d9e8bd;--ac:#F98093;--acink:#4a0f1c;--head1:#12291c;--head2:#0c1f16;--shadow:0 10px 30px rgba(0,0,0,.4)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:linear-gradient(160deg,var(--bg1),var(--bg2));color:var(--ink);min-height:100vh}
+h1,h2,h3{font-family:Fraunces,serif;line-height:1.12}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px 70px}
+header{position:sticky;top:0;z-index:20;background:linear-gradient(90deg,var(--head1),var(--head2));border-bottom:2px solid var(--softline);backdrop-filter:blur(6px)}
+.hbar{max-width:1120px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.hbar img{width:44px;height:44px;object-fit:contain}
+.hbar .nom{font-family:Fraunces,serif;font-size:26px;font-weight:700;margin-right:auto}
+.chipbtn{border:1.5px solid var(--softline);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 16px;font:700 14px Manrope,sans-serif;cursor:pointer}
+.chipbtn:active{transform:scale(.97)}
+.hero{text-align:center;padding:44px 0 10px}
+.hero img.logo{width:min(300px,62vw);height:auto}
+.hero h1{font-size:clamp(32px,6vw,54px);margin:14px 0 10px}
+.hero p{font-size:clamp(16px,2.6vw,20px);color:var(--mut);max-width:680px;margin:0 auto}
+.pills{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0 6px}
+.pill{background:var(--soft);border:1.5px solid var(--softline);color:var(--softink);border-radius:999px;padding:8px 16px;font-weight:800;font-size:14px}
+.pill.rosa{background:var(--ac);border-color:var(--ac);color:var(--acink)}
+.cta{display:inline-block;margin-top:20px;background:var(--ac);color:var(--acink);font-weight:800;font-size:17px;text-decoration:none;border-radius:16px;padding:15px 30px;box-shadow:var(--shadow)}
+section{margin-top:52px}
+section>h2{font-size:clamp(26px,4.5vw,38px);margin-bottom:8px}
+section>.sub{color:var(--mut);font-size:16px;margin-bottom:20px;max-width:720px}
+.filtros{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.filtro{border:1.5px solid var(--softline);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 18px;font:800 14px Manrope,sans-serif;cursor:pointer}
+.filtro.act{background:var(--softline);color:#fff}
+:root[data-modo=noche] .filtro.act{color:#0c1f16}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+.app{background:var(--card);border:1.5px solid var(--line);border-radius:24px;padding:22px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
+.app.oculta{display:none}
+.app .top{display:flex;align-items:center;gap:14px}
+.app .top img{width:64px;height:64px;object-fit:contain;border-radius:16px;background:var(--soft);padding:5px}
+.app h3{font-size:25px}
+.app .para{color:var(--softink);font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.4px}
+.app .desc{color:var(--mut);font-size:15px;line-height:1.45}
+.mini{background:var(--soft);border:1.5px solid var(--line);border-radius:18px;padding:14px;font-size:13px;display:flex;flex-direction:column;gap:8px;min-height:168px}
+.mini .mt{font-family:Fraunces,serif;font-weight:700;font-size:16px;display:flex;justify-content:space-between;align-items:center}
+.mini .row{display:flex;justify-content:space-between;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 11px}
+.mini .row b{white-space:nowrap}
+.mini .bar{height:9px;border-radius:99px;background:var(--line);overflow:hidden}
+.mini .bar i{display:block;height:100%;border-radius:99px;background:var(--softline)}
+.mini .bar.rosa i{background:var(--ac)}
+.mini .tags{display:flex;gap:6px;flex-wrap:wrap}
+.mini .tag{background:var(--card);border:1px solid var(--softline);color:var(--softink);border-radius:999px;padding:3px 10px;font-weight:700;font-size:12px}
+.mini .tag.on{background:var(--ac);border-color:var(--ac);color:var(--acink)}
+.mini .big{font-family:Fraunces,serif;font-size:30px;font-weight:700}
+.mini .grid5{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;text-align:center}
+.mini .grid5 span{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 0;font-weight:700}
+.mini .grid5 span.on{background:var(--ac);color:var(--acink);border-color:var(--ac)}
+.mini .grid5 span.letra{background:var(--softline);color:#fff;border-color:var(--softline);font-family:Fraunces,serif}
+.precio{margin-top:auto}
+.precio .p{font-family:Fraunces,serif;font-size:23px;font-weight:700}
+.precio .d{color:var(--mut);font-size:13.5px;margin-top:2px;line-height:1.4}
+.entrar{display:block;text-align:center;background:var(--ac);color:var(--acink);font-weight:800;font-size:16px;text-decoration:none;border-radius:14px;padding:14px;margin-top:12px}
+.entrar:active{transform:scale(.98)}
+.pasos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.paso{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.paso .n{width:38px;height:38px;border-radius:50%;background:var(--softline);color:#fff;font-family:Fraunces,serif;font-weight:700;font-size:19px;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+.paso h3{font-size:19px;margin-bottom:6px}
+.paso p{color:var(--mut);font-size:14.5px;line-height:1.45}
+details{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:16px 20px;margin-bottom:12px}
+summary{font-weight:800;cursor:pointer;font-size:16px}
+details p{color:var(--mut);margin-top:10px;line-height:1.5;font-size:15px}
+.soporte{background:var(--card);border:1.5px solid var(--line);border-radius:24px;padding:28px;text-align:center;box-shadow:var(--shadow)}
+.soporte h2{margin-bottom:8px}
+.soporte p{color:var(--mut);margin-bottom:18px}
+footer{text-align:center;color:var(--mut);margin-top:56px;font-size:14px;line-height:2}
+footer button{background:none;border:none;color:var(--softink);font:700 14px Manrope,sans-serif;text-decoration:underline;cursor:pointer}
+dialog{border:none;border-radius:22px;background:var(--card);color:var(--ink);max-width:min(640px,calc(100vw - 32px));max-height:84vh;overflow:auto;padding:28px;margin:auto}
+dialog::backdrop{background:rgba(10,51,35,.55)}
+dialog h2{margin-bottom:14px}
+dialog p,dialog li{color:var(--mut);line-height:1.55;font-size:15px;margin-bottom:10px}
+dialog ul{padding-left:20px}
+.cerrar{margin-top:14px;background:var(--ac);color:var(--acink);border:none;border-radius:12px;padding:12px 26px;font:800 15px Manrope,sans-serif;cursor:pointer}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.hero{padding-top:30px}}
+</style>
+</head>
+<body>
+<header><div class="hbar">
+<img src="icono-192.png" alt="AppIA">
+<span class="nom">AppIA</span>
+<button class="chipbtn" id="btnTema" type="button">Tema</button>
+<button class="chipbtn" id="btnModo" type="button">Noche</button>
+<a class="chipbtn" style="text-decoration:none" href="https://wa.me/529901038894?text=Hola%20AppIA%2C%20necesito%20ayuda" target="_blank" rel="noopener">Soporte</a>
+</div></header>
+<div class="wrap">
+<div class="hero">
+<img class="logo" src="logo-appia.png" alt="AppIA">
+<h1>Tu vida, tus reglas.<br>Tus apps, tu comunidad.</h1>
+<p>AppIA es la casa de <b>9 apps hechas para mujeres</b>: tu dinero, tu trabajo, tus metas, tu lectura, tu mascota, tu equipo y tu familia, cada una en su app, todas sin publicidad.</p>
+<div class="pills">
+<span class="pill rosa">Libre de publicidad</span>
+<span class="pill">Hechas para mujeres</span>
+<span class="pill">Respaldo en la nube</span>
+<span class="pill">Precios en pesos</span>
+<span class="pill">Desde tu teléfono</span>
+</div>
+<a class="cta" href="#apps">Ver las 9 apps</a>
+</div>
+
+<section id="apps">
+<h2>Nuestras apps</h2>
+<p class="sub">Elige la tuya y entra directo: creas tu cuenta en la app y la puedes agregar a la pantalla de inicio de tu teléfono. Todos los precios son en pesos mexicanos (MXN).</p>
+<div class="filtros" role="group" aria-label="Filtrar apps">
+<button class="filtro act" data-f="todas" type="button">Todas</button>
+<button class="filtro" data-f="vida" type="button">Para ti</button>
+<button class="filtro" data-f="trabajo" type="button">Trabajo</button>
+<button class="filtro" data-f="familia" type="button">Familia</button>
+</div>
+<div class="grid">
+
+<article class="app" data-cat="vida">
+<div class="top"><img src="logos/grimorio.png" alt="Mi Grimorio"><div><h3>Mi Grimorio</h3><div class="para">Tu universo místico</div></div></div>
+<p class="desc">16 módulos en cinco universos: tarot, runas, I Ching, tu carta natal, el oráculo de los sueños, tu altar y tu deidad. Todo guardado en la nube, solo para ti.</p>
+<div class="mini">
+<div class="mt"><span>Carta del día</span><span>★</span></div>
+<div class="row"><span>La Estrella · esperanza y calma</span><b>XVII</b></div>
+<div class="row"><span>Luna creciente · 68% iluminada</span><b>Hoy</b></div>
+<div class="row"><span>Consejo: enciende una vela blanca</span><b>Mi Alquimia</b></div>
+<div class="tags"><span class="tag on">Lecturas</span><span class="tag">Carta natal</span><span class="tag">Sueños</span><span class="tag">Altar</span></div>
+</div>
+<div class="precio"><div class="p">$299 activación</div><div class="d">Incluye tu primer mes. Después $49 al mes o $499 al año.</div></div>
+<a class="entrar" href="https://app-grimorio.pages.dev/" target="_blank" rel="noopener">Entrar a Mi Grimorio</a>
+</article>
+
+<article class="app" data-cat="vida familia">
+<div class="top"><img src="logos/ahorria.png" alt="AhorrIA"><div><h3>AhorrIA</h3><div class="para">Tu gastito bajo control</div></div></div>
+<p class="desc">Registra ingresos y gastos del hogar, mira tu presupuesto del mes y comparte la cuenta con tu familia. Sin hojas de cálculo, sin sorpresas a fin de mes.</p>
+<div class="mini">
+<div class="mt"><span>Enero · tu hogar</span><span>Quedan $3,240</span></div>
+<div class="row"><span>Despensa</span><b>$2,180 / $3,000</b></div>
+<div class="bar"><i style="width:73%"></i></div>
+<div class="row"><span>Servicios</span><b>$940 / $1,200</b></div>
+<div class="bar rosa"><i style="width:78%"></i></div>
+<div class="row"><span>Meta: fondo de emergencia</span><b>62%</b></div>
+</div>
+<div class="precio"><div class="p">$49 al mes</div><div class="d">O $299 al año. Cuenta compartida con tu familia.</div></div>
+<a class="entrar" href="https://app-hogar.pages.dev/" target="_blank" rel="noopener">Entrar a AhorrIA</a>
+</article>
+
+<article class="app" data-cat="trabajo">
+<div class="top"><img src="logos/brokia.png" alt="BrokIA"><div><h3>BrokIA</h3><div class="para">Asesoras inmobiliarias</div></div></div>
+<p class="desc">Tu oficina digital: propiedades, clientas, agenda, comisiones, cobranza, reportes y 48 plantillas listas para vender. Todo en tu teléfono.</p>
+<div class="mini">
+<div class="mt"><span>Tu semana</span><span>7 días gratis</span></div>
+<div class="row"><span>Casa en venta · visita hoy 17:00</span><b>$2,450,000</b></div>
+<div class="row"><span>Comisión por cobrar</span><b>$36,000</b></div>
+<div class="row"><span>Clientas en seguimiento</span><b>12</b></div>
+<div class="tags"><span class="tag on">Propiedades</span><span class="tag">Agenda</span><span class="tag">Plantillas</span><span class="tag">Reportes</span></div>
+</div>
+<div class="precio"><div class="p">$199 al mes</div><div class="d">O $1,999 al año. Empieza con 7 días gratis, sin tarjeta.</div></div>
+<a class="entrar" href="https://app-inmobiliaria-01b.pages.dev/" target="_blank" rel="noopener">Entrar a BrokIA</a>
+</article>
+
+<article class="app" data-cat="vida">
+<div class="top"><img src="logos/cumplia.png" alt="CumplIA"><div><h3>CumplIA</h3><div class="para">Tu año soñado, en plan</div></div></div>
+<p class="desc">Manifestar, crear y planificar: metas, vision board, hábitos, tu ritual, journaling y tu ciclo. Tu año soñado convertido en pasos de cada día.</p>
+<div class="mini">
+<div class="mt"><span>Mi año soñado</span><span>Semana 4</span></div>
+<div class="row"><span>Meta: viajar en junio</span><b>40%</b></div>
+<div class="bar rosa"><i style="width:40%"></i></div>
+<div class="row"><span>Hábito de hoy: journaling</span><b>✓ Hecho</b></div>
+<div class="tags"><span class="tag on">Mi ritual</span><span class="tag">Vision board</span><span class="tag">Hábitos</span><span class="tag">Mi ciclo</span></div>
+</div>
+<div class="precio"><div class="p">$29 al mes fundadoras</div><div class="d">Precio de fundadora para las primeras 100. Regular $49 al mes o $299 anual de lanzamiento.</div></div>
+<a class="entrar" href="https://app-cumplia.pages.dev/" target="_blank" rel="noopener">Entrar a CumplIA</a>
+</article>
+
+<article class="app" data-cat="familia">
+<div class="top"><img src="logos/huellia.png" alt="HuellIA"><div><h3>HuellIA</h3><div class="para">Tu mascota, cuidada</div></div></div>
+<p class="desc">Vacunas, desparasitación, citas con el veterinario, alimento y recordatorios de tu mascota, con calendario que se agrega a tu teléfono.</p>
+<div class="mini">
+<div class="mt"><span>Tu mascota</span><span>Al día ✓</span></div>
+<div class="row"><span>Vacuna anual</span><b>En 12 días</b></div>
+<div class="row"><span>Desparasitación</span><b>✓ Hecha</b></div>
+<div class="row"><span>Cita veterinario</span><b>Sáb 10:00</b></div>
+<div class="tags"><span class="tag on">Calendario</span><span class="tag">Recordatorios</span><span class="tag">Historial</span></div>
+</div>
+<div class="precio"><div class="p">$119 al mes</div><div class="d">O $999 al año. Está en prueba: entra y conócela.</div></div>
+<a class="entrar" href="https://app-mascota.pages.dev/" target="_blank" rel="noopener">Entrar a HuellIA</a>
+</article>
+
+<article class="app" data-cat="trabajo">
+<div class="top"><img src="logos/seguria.png" alt="SegurIA"><div><h3>SegurIA</h3><div class="para">Agentes de seguros</div></div></div>
+<p class="desc">Tu oficina digital de seguros: pólizas, clientas, cotizaciones, comisiones, cobranza, siniestros y plantillas. Sin anualidad, un solo precio claro.</p>
+<div class="mini">
+<div class="mt"><span>Tu cartera</span><span>7 días gratis</span></div>
+<div class="row"><span>Pólizas por renovar este mes</span><b>6</b></div>
+<div class="row"><span>Comisiones del mes</span><b>$18,450</b></div>
+<div class="row"><span>Cotización enviada · vida</span><b>En seguimiento</b></div>
+<div class="tags"><span class="tag on">Pólizas</span><span class="tag">Cobranza</span><span class="tag">Siniestros</span><span class="tag">Plantillas</span></div>
+</div>
+<div class="precio"><div class="p">$119 al mes</div><div class="d">Sin anualidad. Empieza con 7 días gratis, sin tarjeta.</div></div>
+<a class="entrar" href="https://app-seguria.pages.dev/" target="_blank" rel="noopener">Entrar a SegurIA</a>
+</article>
+
+<article class="app" data-cat="vida">
+<div class="top"><img src="logos/literia.png" alt="LiterIA"><div><h3>LiterIA</h3><div class="para">Tu librero en tu teléfono</div></div></div>
+<p class="desc">Lee libros en español dentro de la app, sube tus PDF, subraya, escucha en voz alta y escribe tu propio libro. Tu biblioteca, tus estantes, tu racha.</p>
+<div class="mini">
+<div class="mt"><span>Seguir leyendo</span><span>Racha: 6 días</span></div>
+<div class="row"><span>Tu libro actual · capítulo 9</span><b>64%</b></div>
+<div class="bar"><i style="width:64%"></i></div>
+<div class="row"><span>Meta anual</span><b>7 / 12 libros</b></div>
+<div class="tags"><span class="tag on">Mi biblioteca</span><span class="tag">Escuchar</span><span class="tag">Escribe tu libro</span></div>
+</div>
+<div class="precio"><div class="p">$69 al mes</div><div class="d">O $599 al año. Fundadoras: $39 al mes, primeras 50.</div></div>
+<a class="entrar" href="https://app-librero.pages.dev/" target="_blank" rel="noopener">Entrar a LiterIA</a>
+</article>
+
+<article class="app" data-cat="trabajo">
+<div class="top"><img src="logos/equia.png" alt="EquIA"><div><h3>EquIA</h3><div class="para">Tu equipo, en una app</div></div></div>
+<p class="desc">Chat, tableros, proyectos, ventas, calendario, reuniones con videollamada y minuta, y documentos compartidos. Precio por equipo, no por persona.</p>
+<div class="mini">
+<div class="mt"><span>Inicio de tu equipo</span><span>7 días gratis</span></div>
+<div class="row"><span>Proyecto: lanzamiento</span><b>78%</b></div>
+<div class="bar rosa"><i style="width:78%"></i></div>
+<div class="row"><span>Reunión hoy · videollamada</span><b>16:00</b></div>
+<div class="row"><span>Ventas del mes</span><b>$42,300</b></div>
+</div>
+<div class="precio"><div class="p">Desde $99 al mes</div><div class="d">Freelance $99 hasta 3 usuarias · Emprendedora $299 hasta 10. Sin anualidades, 7 días gratis.</div></div>
+<a class="entrar" href="https://app-equia.pages.dev/" target="_blank" rel="noopener">Entrar a EquIA</a>
+</article>
+
+<article class="app" data-cat="familia">
+<div class="top"><img src="logos/playia.png" alt="PlayIA"><div><h3>PlayIA</h3><div class="para">Juegos en familia, en línea</div></div></div>
+<p class="desc">13 juegos para jugar cada quien en su dispositivo: bingo, lotería, UNO, Turista Mundial, memorama, Basta, trivia y más. Creas la sala y compartes el link.</p>
+<div class="mini">
+<div class="mt"><span>Bingo · Sala en línea</span><span>Vamos por Bingo 2</span></div>
+<div class="grid5"><span class="letra">B</span><span class="letra">I</span><span class="letra">N</span><span class="letra">G</span><span class="letra">O</span><span class="on">7</span><span>22</span><span class="on">38</span><span>51</span><span>64</span><span>3</span><span class="on">19</span><span>★</span><span class="on">47</span><span>70</span></div>
+<div class="row"><span>Jugadoras en la sala</span><b>5 / 10</b></div>
+</div>
+<div class="precio"><div class="p">Gratis</div><div class="d">Por ahora es gratis. Tus invitadas entran solo con su nombre, sin cuenta.</div></div>
+<a class="entrar" href="https://app-playia.pages.dev/" target="_blank" rel="noopener">Entrar a PlayIA</a>
+</article>
+</div>
+</section>
+
+<section>
+<h2>Así de fácil</h2>
+<p class="sub">Sin descargar nada de tiendas: cada app vive en su enlace y se agrega a tu pantalla de inicio como cualquier app.</p>
+<div class="pasos">
+<div class="paso"><div class="n">1</div><h3>Elige tu app</h3><p>Toca “Entrar” en la app que quieras y se abre en tu teléfono.</p></div>
+<div class="paso"><div class="n">2</div><h3>Crea tu cuenta</h3><p>Con tu correo y una contraseña. Tu información se guarda en la nube.</p></div>
+<div class="paso"><div class="n">3</div><h3>Empieza gratis o paga en pesos</h3><p>Varias apps tienen días gratis. Pagas con Mercado Pago, en pesos.</p></div>
+<div class="paso"><div class="n">4</div><h3>Agrégala a tu inicio</h3><p>Desde el menú de tu navegador: “Agregar a pantalla de inicio” y queda como app.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Qué es AppIA?</summary><p>AppIA es la casa de 9 apps hechas para mujeres. Cada app es independiente, con su propia cuenta y su propio precio, y todas comparten lo mismo: libre de publicidad, respaldo en la nube y soporte por WhatsApp.</p></details>
+<details><summary>¿Necesito descargar algo?</summary><p>No. Cada app se abre desde su enlace en tu teléfono y, si quieres, la agregas a tu pantalla de inicio para abrirla como cualquier app.</p></details>
+<details><summary>¿Los precios son en pesos?</summary><p>Sí, todos los precios de AppIA son en pesos mexicanos (MXN) y pagas con Mercado Pago.</p></details>
+<details><summary>¿Puedo probar antes de pagar?</summary><p>BrokIA, SegurIA y EquIA tienen 7 días gratis sin tarjeta. PlayIA por ahora es gratis. Las demás muestran su precio en su tarjeta.</p></details>
+<details><summary>¿Mi información está segura?</summary><p>Tu cuenta y tu información se guardan en la nube con acceso solo para ti. El responsable del tratamiento es AppIA; puedes leer el Aviso de Privacidad y los Términos al pie de esta página.</p></details>
+</section>
+
+<section>
+<div class="soporte">
+<h2>Soporte</h2>
+<p>¿Necesitas ayuda con alguna app de AppIA? Escríbenos por WhatsApp y te atendemos.</p>
+<a class="cta" href="https://wa.me/529901038894?text=Hola%20AppIA%2C%20necesito%20ayuda" target="_blank" rel="noopener">Soporte por WhatsApp</a>
+</div>
+</section>
+
+<footer>
+<div><button type="button" data-legal="privacidad">Aviso de Privacidad</button> · <button type="button" data-legal="terminos">Términos y Condiciones</button></div>
+<div>Libre de publicidad · Hechas para mujeres</div>
+<div>Creado por AppIA - 2026 © Todos los derechos reservados.</div>
+</footer>
+</div>
+
+<dialog id="legal">
+<h2 id="legalTit"></h2>
+<div id="legalCuerpo"></div>
+<button class="cerrar" id="legalCerrar" type="button">Cerrar</button>
+</dialog>
+
+<script>
+(function(){
+var temas=['pistacho','loto','bosque'],nombres={pistacho:'Pistacho',loto:'Loto',bosque:'Bosque'};
+function temaActual(){return document.documentElement.dataset.tema||'pistacho'}
+var btnTema=document.getElementById('btnTema'),btnModo=document.getElementById('btnModo');
+function pintaBotones(){btnTema.textContent='Tema: '+nombres[temaActual()];btnModo.textContent=document.documentElement.dataset.modo==='noche'?'Día':'Noche'}
+btnTema.addEventListener('click',function(){var i=(temas.indexOf(temaActual())+1)%temas.length;var t=temas[i];if(t==='pistacho'){delete document.documentElement.dataset.tema}else{document.documentElement.dataset.tema=t}try{localStorage.setItem('appia_tema',t)}catch(e){}pintaBotones()});
+btnModo.addEventListener('click',function(){var noche=document.documentElement.dataset.modo==='noche';if(noche){delete document.documentElement.dataset.modo}else{document.documentElement.dataset.modo='noche'}try{localStorage.setItem('appia_modo',noche?'dia':'noche')}catch(e){}pintaBotones()});
+pintaBotones();
+var filtros=document.querySelectorAll('.filtro'),apps=document.querySelectorAll('.app');
+filtros.forEach(function(b){b.addEventListener('click',function(){filtros.forEach(function(x){x.classList.remove('act')});b.classList.add('act');var f=b.dataset.f;apps.forEach(function(a){a.classList.toggle('oculta',f!=='todas'&&a.dataset.cat.split(' ').indexOf(f)===-1)})})});
+var LEGAL={
+privacidad:{t:'Aviso de Privacidad',c:'<p>Responsable: <b>AppIA</b>.</p><p>Esta página es informativa: no crea cuentas ni recoge datos personales. Cada app de AppIA tiene su propio Aviso de Privacidad dentro de su registro.</p><ul><li>Si nos escribes por WhatsApp, usamos tu mensaje solo para atenderte.</li><li>No vendemos ni compartimos tu información con terceros para publicidad.</li><li>Todas las apps de AppIA son libres de publicidad.</li></ul><p>Para ejercer tus derechos de acceso, rectificación, cancelación u oposición, escríbenos por el botón de Soporte.</p>'},
+terminos:{t:'Términos y Condiciones',c:'<p>Responsable: <b>AppIA</b>.</p><ul><li>AppIA reúne 9 aplicaciones independientes hechas para mujeres; cada una tiene su propia cuenta, precio y condiciones dentro de la app.</li><li>Todos los precios se muestran en pesos mexicanos (MXN) y pueden actualizarse; el precio vigente es el que muestra cada app al momento de pagar.</li><li>Los días gratis y precios de fundadora aplican según lo indicado en cada app y hasta agotar el cupo señalado.</li><li>El uso de cada app implica aceptar sus Términos y su Aviso de Privacidad al crear tu cuenta.</li></ul><p>Para cualquier duda, escríbenos por el botón de Soporte.</p>'}
+};
+var dlg=document.getElementById('legal');
+document.querySelectorAll('[data-legal]').forEach(function(b){b.addEventListener('click',function(){var l=LEGAL[b.dataset.legal];document.getElementById('legalTit').textContent=l.t;document.getElementById('legalCuerpo').innerHTML=l.c;if(dlg.showModal)dlg.showModal()})});
+document.getElementById('legalCerrar').addEventListener('click',function(){dlg.close()});
+if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
+})();
+</script>
+</body>
+</html>
