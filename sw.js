@@ -1,4 +1,4 @@
-const CACHE = 'appia-mama-v4';
+const CACHE = 'appia-mama-v5';
 const ARCHIVOS = [
   '.',
   'index.html',
