@@ -1,5 +1,5 @@
-const CACHE = 'appia-mama-v6';
-const ARCHIVOS = [
+const CACHE = 'appia-mama-v8';
+const ARCHIVOS = ['tarjeta-2027-appia.png',
   '.',
   'index.html',
   'manifest.json',
