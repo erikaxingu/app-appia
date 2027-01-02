@@ -44,7 +44,7 @@
   .manifiesto{margin-top:18px;font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--melon);font-weight:500;max-width:34ch}
   .hero-sub{margin-top:10px;color:rgba(247,244,213,.82);max-width:46ch}
   .quick{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px}
-  .quick a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;
+  .quick a,.quick span{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;
     border:1.5px solid rgba(247,244,213,.45);color:var(--beige);font-weight:600;font-size:.95rem;transition:background .2s,border-color .2s}
   .quick a:hover{background:rgba(247,244,213,.12);border-color:var(--beige)}
   .quick a.ig{background:var(--loto);border-color:var(--loto);color:var(--dark)}
@@ -176,14 +176,14 @@
       <p class="hero-sub">AppIA es la casa de las apps que Erika y Mel crean para mujeres independientes. 9 apps hechas para mujeres, libre de publicidad. Entra directo a la tuya:</p>
       <nav class="quick" aria-label="Links directos a las apps">
         <a href="https://app-grimorio.pages.dev/" target="_blank" rel="noopener">GrimorIA</a>
-        <a href="https://app-hogar.pages.dev/" target="_blank" rel="noopener">GastIA</a>
+        <a href="https://app-hogar.pages.dev/" target="_blank" rel="noopener">AhorrIA</a>
         <a href="https://app-inmobiliaria-01b.pages.dev/" target="_blank" rel="noopener">BrokIA</a>
         <a href="https://app-cumplia.pages.dev/" target="_blank" rel="noopener">CumplIA</a>
-        <a href="https://app-mascota.pages.dev/" target="_blank" rel="noopener">HuellIA</a>
-        <a href="https://app-seguria.pages.dev/" target="_blank" rel="noopener">SegurIA</a>
-        <a href="https://app-librero.pages.dev/" target="_blank" rel="noopener">LiterIA</a>
+        <span aria-label="HuellIA, próximamente">HuellIA · Próximamente</span>
+        <span aria-label="SegurIA, próximamente">SegurIA · Próximamente</span>
+        <span aria-label="LiterIA, próximamente">LiterIA · Próximamente</span>
         <a href="https://app-equia.pages.dev/" target="_blank" rel="noopener">EquIA</a>
-        <a href="https://app-playia.pages.dev/" target="_blank" rel="noopener">PlayIA</a>
+        <span aria-label="PlayIA, próximamente">PlayIA · Próximamente</span>
         <a class="ig" href="https://www.instagram.com/appia.mx/" target="_blank" rel="noopener">Instagram @appia.mx</a>
         <a class="tt" href="https://www.tiktok.com/@appia.mx" target="_blank" rel="noopener">TikTok @appia.mx</a>
       </nav>
@@ -206,7 +206,6 @@
     <div class="apps-grid">
       <article class="card melon reveal">
         <img class="logo" src="logos/cumplia.png" alt="Logo de CumplIA">
-        <h3>CumplIA</h3>
         <p class="frase">No sueñes tu meta. Cúmplela.</p>
         <p>Metas, hábitos, journaling y preguntas para conocerte: quién eres hoy y quién quieres llegar a ser. Paso a paso, sin perfección y con constancia.</p>
         <a class="btn dark" href="https://app-cumplia.pages.dev/" target="_blank" rel="noopener">Quiero entrar</a>
@@ -222,7 +221,6 @@
 
       <article class="card midnight reveal">
         <img class="logo" src="logos/brokia.png" alt="Logo de BrokIA">
-        <h3>BrokIA</h3>
         <p class="frase">Vende, asegura y crece.</p>
         <p>Para asesoras inmobiliarias: CRM más 96 plantillas para Claude, listas para trabajar tus clientes y tus cierres con estructura.</p>
         <a class="btn loto" href="https://app-inmobiliaria-01b.pages.dev/" target="_blank" rel="noopener">Quiero entrar</a>
@@ -230,7 +228,6 @@
 
       <article class="card rosy reveal">
         <img class="logo" src="logos/grimoria.png" alt="Logo de GrimorIA">
-        <h3>GrimorIA</h3>
         <p class="frase">Tu comunidad brujil, con clase.</p>
         <p>Tu grimorio digital: un espacio para tu práctica y tu comunidad, creado con el mismo cuidado que todo en AppIA.</p>
         <a class="btn dark" href="https://app-grimorio.pages.dev/" target="_blank" rel="noopener">Quiero entrar</a>
@@ -238,15 +235,13 @@
 
       <article class="card sober reveal">
         <img class="logo" src="logos/seguria.png" alt="Logo de SegurIA">
-        <h3>SegurIA</h3>
         <p class="frase">Seguros sin enredos.</p>
         <p>Para asesoras de seguros: pólizas, comisiones, cobranza, siniestros y plantillas en un solo lugar.</p>
-        <a class="btn dark" href="https://app-seguria.pages.dev/" target="_blank" rel="noopener">Quiero entrar</a>
+        <span class="chip">Próximamente</span>
       </article>
 
       <article class="card melon reveal">
-        <img class="logo" src="logos/gastia.png" alt="Logo de GastIA">
-        <h3>GastIA</h3>
+        <img class="logo" src="logos/ahorria.png" alt="Logo de AhorrIA">
         <p class="frase">Tu bitácora de gastos.</p>
         <p>Lo que gastas siempre, en orden: bitácora de hoy, historial, lista del súper e inventario de tu alacena.</p>
         <a class="btn dark" href="https://app-hogar.pages.dev/" target="_blank" rel="noopener">Quiero entrar</a>
@@ -254,10 +249,9 @@
 
       <article class="card rosy reveal">
         <img class="logo" src="logos/huellia.png" alt="Logo de HuellIA">
-        <h3>HuellIA</h3>
         <p class="frase">El cuidado de tus mascotas, en orden.</p>
         <p>Vacunas, citas, comida y recordatorios de tus mascotas, todo en un solo lugar.</p>
-        <a class="btn dark" href="https://app-mascota.pages.dev/" target="_blank" rel="noopener">Quiero entrar</a>
+        <span class="chip">Próximamente</span>
       </article>
 
       <article class="card midnight reveal">
@@ -265,7 +259,7 @@
         <h3>LiterIA</h3>
         <p class="frase">Tu biblioteca, contigo.</p>
         <p>Lee, guarda tus libros, subraya y hasta escribe el tuyo, con tu meta de lectura del año.</p>
-        <a class="btn loto" href="https://app-librero.pages.dev/" target="_blank" rel="noopener">Quiero entrar</a>
+        <span class="chip">Próximamente</span>
       </article>
 
       <article class="card melon reveal">
@@ -273,7 +267,7 @@
         <h3>PlayIA</h3>
         <p class="frase">A jugar en familia.</p>
         <p>17 juegos en línea para jugar cada quien desde su teléfono: bingo, lotería, UNO y más. Gratis por ahora.</p>
-        <a class="btn dark" href="https://app-playia.pages.dev/" target="_blank" rel="noopener">Quiero entrar</a>
+        <span class="chip">Próximamente</span>
       </article>
     </div>
   </div>
