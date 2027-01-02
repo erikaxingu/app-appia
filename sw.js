@@ -1,4 +1,4 @@
-const CACHE = 'appia-mama-v11';
+const CACHE = 'appia-mama-v12';
 const ARCHIVOS = ['tarjeta-2027-appia.png',
   '.',
   'index.html',
@@ -9,7 +9,7 @@ const ARCHIVOS = ['tarjeta-2027-appia.png',
   'icono-192.png',
   'icono-512.png',
   'og-appia.jpg',
-  'logos/grimorio.png',
+  'logos/grimoria.png',
   'logos/gastia.png',
   'logos/brokia.png',
   'logos/cumplia.png',
